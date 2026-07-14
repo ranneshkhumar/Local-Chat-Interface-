@@ -1,0 +1,48 @@
+2026-07-14 20:20:27 [INFO] src.local_chat.client - Performing health check against Ollama service...
+2026-07-14 20:20:29 [INFO] src.local_chat.client - Health check passed: Ollama is online and model 'gemma4:latest' is ready.
+2026-07-14 20:20:39 [INFO] src.local_chat.session - Session model switched: gemma4:latest -> mistral:latest
+2026-07-14 20:20:58 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 20:21:02 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 20:48:42 [INFO] src.local_chat.client - Performing health check against Ollama service...
+2026-07-14 20:48:44 [INFO] src.local_chat.client - Health check passed: Ollama is online and model 'gemma4:latest' is ready.
+2026-07-14 20:49:26 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 20:49:52 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 20:52:25 [INFO] src.local_chat.client - Performing health check against Ollama service...
+2026-07-14 20:52:27 [INFO] src.local_chat.client - Health check passed: Ollama is online and model 'gemma4:latest' is ready.
+2026-07-14 20:52:31 [INFO] src.local_chat.session - Session model switched: gemma4:latest -> mistral:latest
+2026-07-14 20:52:58 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 20:53:08 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 20:53:18 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 20:53:33 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:01:56 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:02:29 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:07:27 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:07:59 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:09:02 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:09:15 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:15:38 [INFO] src.local_chat.client - Performing health check against Ollama service...
+2026-07-14 21:15:40 [INFO] src.local_chat.client - Health check passed: Ollama is online and model 'gemma4:latest' is ready.
+2026-07-14 21:15:44 [INFO] src.local_chat.session - Session model switched: gemma4:latest -> mistral:latest
+2026-07-14 21:16:02 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:16:07 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:16:39 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:16:46 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:17:01 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:17:11 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:17:16 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:17:26 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:28:56 [INFO] src.local_chat.client - Performing health check against Ollama service...
+2026-07-14 21:28:59 [INFO] src.local_chat.client - Health check passed: Ollama is online and model 'gemma4:latest' is ready.
+2026-07-14 21:29:03 [INFO] src.local_chat.session - Session model switched: gemma4:latest -> mistral:latest
+2026-07-14 21:29:45 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:29:55 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:30:10 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:30:22 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:31:20 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:31:35 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:32:16 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:32:24 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:32:35 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:32:52 [INFO] src.local_chat.client - Chat stream completed successfully.
+2026-07-14 21:33:14 [INFO] src.local_chat.client - Chat stream started.
+2026-07-14 21:33:23 [INFO] src.local_chat.client - Chat stream completed successfully.
